@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600;700&family=Merriweather:wght@300;400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F5F1ED;
+  --color-cream-light: #FAF8F6;
+  --color-sage-dark: #4A6741;
+  --color-sage: #6B8E6F;
+  --color-sage-light: #8BA88A;
+  --color-gold: #C9A876;
+  --color-gold-light: #D4A574;
+  --color-white: #FFFFFF;
+  --color-text-dark: #3D3D3D;
+
+  --color-primary: var(--color-sage-dark);
+  --color-secondary: var(--color-gold);
+  --color-accent: var(--color-sage);
+  --color-background: var(--color-cream);
+  --color-surface: var(--color-cream-light);
+
+  --font-script: "Great Vibes", cursive;
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "Merriweather", serif;
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Reusable section container — centers content with consistent padding */
+.section-container {
+  width: 100%;
+  max-width: 80rem; /* 1280px — same as max-w-7xl */
+  margin-inline: auto;
+  padding-inline: 1.5rem; /* 24px — same as px-6 */
+}
+
+@media (min-width: 640px) {
+  .section-container {
+    padding-inline: 2rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .section-container {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* Typography utilities */
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-sage-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-sage);
+}
+
+/* Selection color */
+::selection {
+  background: var(--color-sage-light);
+  color: var(--color-white);
+}
