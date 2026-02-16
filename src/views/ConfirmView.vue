@@ -81,7 +81,7 @@ const resetForm = () => {
           </svg>
         </div>
         <p class="font-body text-text-dark/80 text-sm leading-[1.9] max-w-lg mx-auto mb-2">
-          Por favor, confirme sua presença até o dia <strong class="text-sage-dark">15 de Fevereiro de 2026</strong>.
+          Por favor, confirme sua presença.
         </p>
         <p class="font-body text-text-dark/60 text-xs leading-relaxed max-w-md mx-auto">
           Ao confirmar, você será redirecionado para o WhatsApp para enviar a confirmação.
