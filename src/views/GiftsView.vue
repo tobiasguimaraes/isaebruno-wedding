@@ -124,9 +124,14 @@ const abrirPix = async (presente) => {
 }
 
 const gerarPix = (valor) => {
+
+  // 000201
+  // 26
+  // 360014br.gov.bcb.pix0114+5541991119766
+  // 520400005303986540580.005802BR5925ISABELA CAROLINA MACHADO 6008CURITIBA62580520SAN2026021815304391150300017br.gov.bcb.brcode01051.0.063047AE6
   const chave = '09294807916';
-  const nome = 'Isabela Carolina Machado de Lima';
-  const cidade = 'SAO PAULO';
+  const nome = 'ISABELA CAROLINA MACHADO';
+  const cidade = 'CURITIBA';
   const valorFormatado = valor.toFixed(2);
 
   // Gera um ID de transação único de 10 caracteres
@@ -141,7 +146,7 @@ const gerarPix = (valor) => {
   // Monta o payload sem o CRC
   let payload =
     "000201" + // Payload Format Indicator
-    "26" + campo26.length.toString().padStart(2, "0") + campo26 + // Merchant Account Information
+    "26360014br.gov.bcb.pix0114+5541991119766" + // + campo26.length.toString().padStart(2, "0") + campo26 + // Merchant Account Information
     "52040000" + // Merchant Category Code
     "5303986" + // Transaction Currency (986 = BRL)
     "54" + valorFormatado.length.toString().padStart(2, "0") + valorFormatado + // Transaction Amount
